@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261224-170728-0054-MicicThreeSquareRecordTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6d4ba0426ec81193b4d8241b0479ae7633482a35df6ca9eecace688445c60ad9",
+      "source": {
+        "revision": "0fe7fcd7dc3c72d87257a3f2b32f75dd7b691297",
+        "path": "README.md",
+        "sha256": "f4891306caf6e43892ef6acb15b9a62e9116a374b8d1578daa8925ad6bffe2f5",
+        "authors": [
+          "Nenad Mićić"
+        ],
+        "locator": "Nenad Mićić, OEIS A395008, revision thirty three, lines two through nine, including the linked table through index sixty five, and examples on lines twelve through fifteen.",
+        "prior_credit": "Nenad Mićić supplies the table and triples. Eberhard R. Hilf's A051952 identifies the earlier primitive positions lacking a positive triple. Open Math Agents credits jaredwilder for the check through 445. The full table is a computational report."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $k$ with a representation $k=x^2+y^2+z^2$ in integers $x\\ge y\\ge z\\ge0$, let $s_3(k)$ be the least possible $x-z$. Skip integers with no representation. Call $k$ a record if $s_3(k)$ exceeds the minimum spread at every smaller positive representable integer. List the record positions in increasing order as $a(1),a(2),\\ldots$.\n\nThe first $65$ positions, read in order, are\n\n$1,4,10,16,37,58,64$\n\n$130,148,232,256,445,520,592$\n\n$928,1024,1780,2080,2368,3712,4096$\n\n$7120,8320,9472,14848,16384,28480,33280$\n\n$37888,59392,65536,113920,133120,151552,237568$\n\n$262144,455680,532480,606208,950272,1048576,1822720$\n\n$2129920,2424832,3801088,4194304,7290880,8519680,9699328$\n\n$15204352,16777216,29163520,34078720,38797312,60817408,67108864$\n\n$116654080,136314880,155189248,243269632,268435456,466616320,545259520$\n\n$620756992,973078528$\n\nCall a record primitive if it is not four times an earlier record. Through $445$ the primitive records are exactly $1,10,37,58,130,445$, with minimum spreads $1,3,6,7,9,17$ respectively.\n\nAt $445=20^2+6^2+3^2$ all three roots are positive and the spread is minimal. Every representation of any earlier record requires a zero root.",
+          "title": "The first 65 records for the minimum spread of three squares",
+          "value": "The list specifies every gap between consecutive records and isolates the first record that admits a positive triple. It gives a finite test of the proposed recurrence."
+        },
+        "zh": {
+          "statement": "对能写成 $k=x^2+y^2+z^2$ 的正整数 $k$，在整数 $x\\ge y\\ge z\\ge0$ 的所有表示中，记 $x-z$ 的最小值为 $s_3(k)$。跳过没有这种表示的数。若 $s_3(k)$ 严格大于所有比 $k$ 小且能这样表示的正整数的最小极差，就称 $k$ 为纪录点。把这些纪录点从小到大列为 $a(1),a(2),\\ldots$。\n\n前 $65$ 个纪录点依次为\n\n$1,4,10,16,37,58,64$\n\n$130,148,232,256,445,520,592$\n\n$928,1024,1780,2080,2368,3712,4096$\n\n$7120,8320,9472,14848,16384,28480,33280$\n\n$37888,59392,65536,113920,133120,151552,237568$\n\n$262144,455680,532480,606208,950272,1048576,1822720$\n\n$2129920,2424832,3801088,4194304,7290880,8519680,9699328$\n\n$15204352,16777216,29163520,34078720,38797312,60817408,67108864$\n\n$116654080,136314880,155189248,243269632,268435456,466616320,545259520$\n\n$620756992,973078528$\n\n若某个纪录点不能写成更早的一个纪录点的四倍，就称它为原始纪录点。不超过 $445$ 的原始纪录点恰为 $1,10,37,58,130,445$，相应的最小极差依次是 $1,3,6,7,9,17$。\n\n在 $445=20^2+6^2+3^2$ 中，三个底数全为正且极差最小。每个更早的纪录点的每种三平方表示都至少有一个底数为零。",
+          "title": "三平方和最小极差的前六十五个纪录点",
+          "value": "这张表列出相邻纪录点之间的全部间隔，也标出了首个能用三个正整数的平方和表示的纪录点，可以用来核对递推猜想的有限情形。"
+        }
+      }
+    }
+  }
 }
