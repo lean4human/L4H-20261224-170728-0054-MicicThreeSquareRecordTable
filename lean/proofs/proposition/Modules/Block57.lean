@@ -1,0 +1,25 @@
+import Block56
+import R67108864
+import R69530112
+import R71951360
+import R74372608
+import R76793856
+import R79215104
+import R81636352
+import R84057600
+import R86478848
+import R88900096
+import R91321344
+import R93742592
+import R96163840
+import R98585088
+import R101006336
+import R103427584
+import R105848832
+import R108270080
+import R110691328
+import R113112576
+import R115533824
+namespace Micic
+theorem block57 : region 445 116654080 := (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat (concat block56 Center.win67108864) Center.win69530112) Center.win71951360) Center.win74372608) Center.win76793856) Center.win79215104) Center.win81636352) Center.win84057600) Center.win86478848) Center.win88900096) Center.win91321344) Center.win93742592) Center.win96163840) Center.win98585088) Center.win101006336) Center.win103427584) Center.win105848832) Center.win108270080) Center.win110691328) Center.win113112576) Center.win115533824)
+end Micic
